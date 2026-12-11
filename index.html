@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALFA IAS ACADEMY - General Knowledge Test Paper [Test Code-25ALFAGK001E]</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --primary: #1b365d;
+      --primary-dark: #10233f;
+      --border: #d8e0ea;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 40px 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .academy-title {
+      margin: 0;
+      font-size: 1.9rem;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    .sub-title {
+      margin: 6px 0 12px 0;
+      font-size: 1.08rem;
+      color: #cbd5e1;
+      font-weight: 400;
+    }
+
+    .paper-heading {
+      display: inline-block;
+      margin: 0;
+      padding: 6px 16px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 6px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+
+    .q-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin: 0 0 14px 0;
+      white-space: pre-line;
+    }
+
+    .options-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: #fafbfd;
+      cursor: pointer;
+    }
+
+    .option-item input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .option-label {
+      font-size: 0.96rem;
+      cursor: pointer;
+      flex: 1;
+    }
+
+    @media print {
+      html, body {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" ondragstart="return false;">
+  <header>
+    <h1 class="academy-title">ALFA IAS ACADEMY</h1>
+    <p class="sub-title">Multiple Choice Questions GK Test Paper</p>
+    <h2 class="paper-heading">General Knowledge Test Paper [Test Code-25ALFAGK001E]</h2>
+  </header>
+
+  <main class="container" id="questionsContainer"></main>
+
+  <script>
+    const questions = [
+      { id: 1, q: "1. Who was the founder of Seva Sadan in Bombay ?", options: { A: "Baharamji Malabari", B: "Shiva Narrain Agnihotri", C: "R. G. Bhandarkar", D: "B. K. Jayakar" } },
+      { id: 2, q: "2. Whom did Sir Charles Napier replace as British Resident of Sindh ?", options: { A: "Alexander Burnier", B: "James Outram", C: "Sir John Karne", D: "Sir Eyre Coote" } },
+      { id: 3, q: "3. When was the East India Company brought under the parliamentary control ?", options: { A: "1773", B: "1784", C: "1793", D: "None of the above" } },
+      { id: 4, q: "4. Which one of the following Acts created ‘Board of control’ ?", options: { A: "Regulating Act, 1773", B: "Pitt’s India Act, 1784", C: "Act of 1813", D: "Act of 1833" } },
+      { id: 5, q: "5. Which one of the following historians has written about the nature of the movement of 1857 that “It was neither first nor national nor a war of independence.” ?", options: { A: "T. R. Holmes", B: "R. C. Majumdar", C: "S. B. Chaudhuri", D: "G. B. Mallison" } },
+      { id: 6, q: "6. Which one of the following pairs is not correctly matched ?", options: { A: "Jhansi — Laxmi Bai", B: "Gwalior — Tatya Tope", C: "Kanpur — Nana Saheb", D: "Allahabad — Kunwar Singh" } },
+      { id: 7, q: "7. The official historian of the movement of 1857 was—", options: { A: "S. N. Sen", B: "R. C. Majumdar", C: "Tarachand", D: "V. D. Savarkar" } },
+      { id: 8, q: "8. Find out the incorrect match.", options: { A: "Speaker of Lok Sabha : Om Birla", B: "Deputy Speaker of Lok Sabha : Sanjay Malhotra", C: "Chairman of Rajya Sabha : C.P.Radha Krishnan", D: "Vice-Chairman of Rajya Sabha : Harivansh Narayan Singh" } },
+      { id: 9, q: "9. Who had chaired the Indian Education commission in 1882 ?", options: { A: "Macaulay", B: "Sadler", C: "W. W. Hunter", D: "None of the above" } },
+      { id: 10, q: "10. Find out the incorrect pair.", options: { A: "Santhals - Jharkhand", B: "Kol tribes - Jharkhand and WB", C: "Chuar tribes -- West Bengal", D: "Pahariyas tribes -- Rajastan" } },
+      { id: 11, q: "11. Match List-I with List-II and select the correct answer by using codes given below—\nList-I\n(a) Laxmi Bai\n(b) Tatya Tope\n(c) Nana Saheb\n(d) Bahadur Shah\nList-II\n1. Deported to Rangoon\n2. Fled to Nepal\n3. Captured and executed\n4. Killed in battle\nCodes :\n—(a) (b) (c) (d)", options: { A: "4 3 2 1", B: "2 4 3 1", C: "1 2 3 4", D: "4 2 3 1" } },
+      { id: 12, q: "12. Which of the following pairs are correctly matched ?\n1. Brahmo Samaj – Swami Brahmanand\n2. Dev Samaj – Swami Satyanand Agnihotri\n3. Arya Samaj – Swami Dayanand\n4. Ram Krishna Mission – Swami Ramkrishna Paramhansa\nChoose the correct answer from the codes given below—\nCodes :", options: { A: "1 and 2", B: "2 and 3", C: "3 and 4", D: "1 and 4" } },
+      { id: 13, q: "13. Which one of the following journals had conducted a bitter campaign against the practice of Sati ?", options: { A: "Sambad Kaumadi", B: "Bangadoot", C: "Samachar Darpan", D: "Samachar Chandrika" } },
+      { id: 14, q: "14. In which of the following places ‘Jatiya Sarkar’ a parallel government was formed during the Quit India Movement ?", options: { A: "Satara", B: "Tamaluk", C: "Ballia", D: "None of the above" } },
+      { id: 15, q: "15. Who among the following was elected as president of Indian National Congress after the resignation of Subhas Chandra Bose ?", options: { A: "Dr. Rajendra Prasad", B: "Pattabhi Sitaramayya", C: "Sarojini Naidu", D: "Maulana Abul Kalam Azad" } },
+      { id: 16, q: "16. The party which observed ‘Black day’ on 3 July, 1947 against partition of India was—", options: { A: "Indian National Congress", B: "Forward Bloc", C: "Hindu Mahasabha", D: "Communist Party of India" } },
+      { id: 17, q: "17. Who was the author of ‘Pather Dabi’ a novel which glorified the path of violent revolution and which was banned by the British Government ?", options: { A: "Premchand", B: "Sharatchandra Chatterji", C: "Bankimchandra Chatterji", D: "Ajai Ghosh" } },
+      { id: 18, q: "18. The newspaper ‘Man in India’ was edited by—", options: { A: "Surjit Chadra Sinha", B: "Ashok Kumar Sarkar", C: "Ram Gopal Maheshwari", D: "Shiv Prasad Gupta" } },
+      { id: 19, q: "19. Who edited “Sahid Bhagat Singh : Dastavejo Ke Aine Mein” ?", options: { A: "Irfan Habib", B: "Malavinder Jit Singh", C: "Chaman Lal", D: "Amalesh Tripathi" } },
+      { id: 20, q: "20. Which of the following writers was not associated with ‘economic nationalism’ ?", options: { A: "R. C. Dutt", B: "G. V. Joshi", C: "Dadabhai Naoroji", D: "Annie Besant" } },
+      { id: 21, q: "21. The branch that deals with the plants studies in the geological past is called—", options: { A: "Pteridology", B: "Palaeobotany", C: "Neurology", D: "Archaeology" } },
+      { id: 22, q: "22. Birbal Sahni Institute of Palaeobotany is situated at—", options: { A: "Allahabad", B: "Delhi", C: "Mumbai", D: "Lucknow" } },
+      { id: 23, q: "23. In plants, largest egg is found in—", options: { A: "Cycas", B: "Sequoia", C: "Pinus", D: "Selaginella" } },
+      { id: 24, q: "24. Which one of the following is an example of symbiosis ?", options: { A: "Utricularia", B: "Agaricus", C: "Lichen", D: "Mango" } },
+      { id: 25, q: "25. Which of the following pteridophytes is known as ‘Horse-tail’ ?", options: { A: "Rhynia", B: "Selaginella", C: "Equisetum", D: "None of these" } },
+      { id: 26, q: "26. Marsilea is a—", options: { A: "Homosporic pteridophyte", B: "Heterosporic pteridophyte", C: "Non-sporic pteridophyte", D: "Seeded pteridophyte" } },
+      { id: 27, q: "27. A plant bearing two types of spores is termed as—", options: { A: "Heterospory", B: "Seed habit", C: "Homospory", D: "All of these" } },
+      { id: 28, q: "28. In Pinus present only—", options: { A: "Male cone", B: "Female cone", C: "Male and female cones", D: "All of these" } },
+      { id: 29, q: "29. Number of cotyledons found in the embryo of Cycas is—", options: { A: "4", B: "2", C: "3", D: "1" } },
+      { id: 30, q: "30. Bryophytes are—", options: { A: "Aquatic", B: "Terrestrial", C: "Amphibious", D: "None of these" } },
+      { id: 31, q: "31. Sporophyte is dependent on gametophyte in—", options: { A: "Algae", B: "Pteridophyta", C: "Fungi", D: "Bryophyta" } },
+      { id: 32, q: "32. In gametophytic phase of Bryophyta the last cell is—", options: { A: "Gamete", B: "Spore", C: "Elater", D: "Zygote" } },
+      { id: 33, q: "33. In Funaria, the calyptra is formed by—", options: { A: "Antheridium", B: "Columella", C: "Capsule", D: "Archegonium" } },
+      { id: 34, q: "34. A bryophyte differes from pteridophyte in—", options: { A: "Archegonia", B: "Lack of vascular tissue", C: "Independent gametophyte", D: "None of these" } },
+      { id: 35, q: "35. Acid rain is mainly a mixture of—", options: { A: "Sulphuric acid and nitric acid", B: "Hexane and methane", C: "Acetic acid and bromine", D: "Ascorbic acid and citric acid" } },
+      { id: 36, q: "36. Ribosomes are sites for—", options: { A: "Protein synthesis", B: "Photosynthesis", C: "Fat synthesis", D: "Respiration" } },
+      { id: 37, q: "37. Pyramid of energy is—", options: { A: "Alwayss inverted", B: "Always upright", C: "Sometimes inverted and sometimes upright", D: "None of these" } },
+      { id: 38, q: "38. ATP is—", options: { A: "An enzyme which brings about oxidation", B: "A hormone", C: "A molecule with high energy phosphate bond", D: "A protein" } },
+      { id: 39, q: "39. Which one of the following is not a feature of prokaryotic cell ?", options: { A: "Absence of nuclear membrane and the nucleus", B: "Absence of cell organelles", C: "Absence of genetic material", D: "Absence of histone protein in the chromosome" } },
+      { id: 40, q: "40. Which one of the following is highly dangerous radioactive pollutant ?", options: { A: "Phosphorus-32", B: "Sulphur-35", C: "Strontium-90", D: "Calcium-40" } },
+      { id: 41, q: "41. One pipe can fill a tank three times as fast as another pipe. If together the two pipes can fill the tank in 36 minutes, then the slower pipe alone will be able to fill the tank in", options: { A: "81 minutes", B: "108 minutes", C: "144 minutes", D: "192 minutes" } },
+      { id: 42, q: "42. A person crosses 600 meter long street in 5 minutes. What is his speed in km per hour ?", options: { A: "3.6", B: "7.2", C: "8.4", D: "10" } },
+      { id: 43, q: "43. An express train travelled at an average speed of 100 km/hr stopping for three minutes after every 75 km. How long did it take to reach its destination 600 km from the starting point ?", options: { A: "6 hours 21 minutes", B: "6 hours 24 minutes", C: "6 hours 27 minutes", D: "6 hours 30 minutes" } },
+      { id: 44, q: "44. A train 240 meters long passed a pole in 24 seconds. How long will it take to pass a platform 650 m long ?", options: { A: "65 sec", B: "89 sec", C: "100 sec", D: "150 sec" } },
+      { id: 45, q: "45. A man takes twice as long to row a distance against the stream as to row the same distance in favour of the stream. The ratio of the speed of the boat (in still water) and the stream is :", options: { A: "2 : 1", B: "3 : 1", C: "3 : 2", D: "4 : 3" } },
+      { id: 46, q: "46. A boat covers a certain distance downstream in 1 hour, while it comes back in 1 ½ hours. If the speed of the stream be 3 kmph, what is the speed of the boat in still water ?", options: { A: "12 kmph", B: "13 kmph", C: "14 kmph", D: "15 kmph" } },
+      { id: 47, q: "47. In what ratio must water be mixed with milk costing Rs.12 per litre to obtain a mixture worth of Rs.8 per litre ?", options: { A: "1 : 2", B: "2 : 1", C: "2 : 3", D: "3 : 2" } },
+      { id: 48, q: "48. A merchant has 1000 kg of sugar, part of which he sells at 8% profit and the rest at 18% profit. He gains 14% on the whole. The quantity sold at 18% profit is :", options: { A: "400 kg", B: "560 kg", C: "600 kg", D: "640 kg" } },
+      { id: 49, q: "49. A sum fetched a total simple interest of Rs.4016.25 at the rate of 9 % per annum in 5 years. What is the sum ?", options: { A: "Rs.4462.50", B: "Rs.8032.50", C: "Rs.8900.00", D: "Rs.8925.00" } },
+      { id: 50, q: "50. A sum of money at simple interest amounts to Rs.815 in 3 years and to Rs.854 in 4 years. The sum is :", options: { A: "Rs.650", B: "Rs.690", C: "Rs.698", D: "Rs.700" } },
+      { id: 51, q: "51. Which article of the Indian Constitution deals with the election of the President?", options: { A: "Article 52", B: "Article 54", C: "Article 56", D: "Article 58" } },
+      { id: 52, q: "52. The concept of 'Fundamental Duties' was added to the Constitution by which amendment?", options: { A: "42nd Amendment", B: "44th Amendment", C: "61st Amendment", D: "73rd Amendment" } },
+      { id: 53, q: "53. Who is the head of the State Government in India?", options: { A: "Prime Minister", B: "Governor", C: "President", D: "Chief Minister" } },
+      { id: 54, q: "54. Which of the following is not a part of the Directive Principles of State Policy?", options: { A: "Right to work", B: "Right to education", C: "Right to property", D: "Right to health" } },
+      { id: 55, q: "55. The Rajya Sabha is composed of how many members?", options: { A: "245", B: "250", C: "300", D: "330" } },
+      { id: 56, q: "56. What is the minimum age to contest for the Lok Sabha elections?", options: { A: "21 years", B: "25 years", C: "30 years", D: "35 years" } },
+      { id: 57, q: "57. Which Constitutional Article empowers the Parliament to make laws for the states?", options: { A: "Article 245", B: "Article 246", C: "Article 247", D: "Article 248" } },
+      { id: 58, q: "58. The term 'Political Party' is defined in which section of the Representation of the People Act, 1951?", options: { A: "Section 2", B: "Section 3", C: "Section 4", D: "Section 5" } },
+      { id: 59, q: "59. Which of the following is not a part of the basic structure of the Constitution?", options: { A: "Rule of Law", B: "Fundamental Rights", C: "Sovereignty", D: "Right to Vote" } },
+      { id: 60, q: "60. Who among the following has the authority to dissolve the Lok Sabha?", options: { A: "President", B: "Prime Minister", C: "Speaker of Lok Sabha", D: "Chief Justice" } },
+      { id: 61, q: "61. Which is the correct sequence of the various sectors in GDP of India in the descending order ?", options: { A: "Primary Sector, Secondary Sector, Tertiary Sector", B: "Primary Sector, Tertiary Sector, Secondary Sector", C: "Secondary Sector, Tertiary Sector, Primary Sector", D: "Tertiary Sector, Secondary Sector, Primary Sector" } },
+      { id: 62, q: "62. A and B can do a piece of work in 10 days, B and C in 15 days, C and A in 18 days. In how many days will B alone can do that piece of work ?", options: { A: "30 days", B: "20 days", C: "12 days", D: "18 days" } },
+      { id: 63, q: "63. In a certain code LABOUR is written as KBAPTS. How is CANDID written in that code ?", options: { A: "DBOEJE", B: "BBMCHC", C: "DZOCJC", D: "BBMEHE" } },
+      { id: 64, q: "64. Match the following :\nCurrencies\na) Dinar\nb) Von\nc) Peso\nd) Rouble\nCountries\n1) Korea\n2) Iraq\n3) Russia\n4) Philippines\nCodes:\na b c d", options: { A: "1 2 3 4", B: "2 1 4 3", C: "1 4 3 2", D: "1 3 4 2" } },
+      { id: 65, q: "65. Match List I with List II :\nList I River\na) Hwang Ho\nb) Niger\nc) Volga\nd) Mackenzie\nList II Empties into\n1) Beaufort Sea\n2) Yellow Sea\n3) Gulf of Guinea\n4) Caspean Sea\nCodes:\na b c d", options: { A: "2 1 3 4", B: "2 3 4 1", C: "1 3 2 4", D: "4 2 1 3" } },
+      { id: 66, q: "66. Match List I with List II :\nList I\na) Monolithic Rathas\nb) Kailasanatha Temple\nc) Virattaneswara Temple\nd) Parasurameswara Temple\nList II\n1) Tiruttani\n2) Gudimallam\n3) Kanchepuram\n4) Mamallapuram\nCodes:\na b c d", options: { A: "4 3 1 2", B: "3 4 1 2", C: "1 3 2 4", D: "4 2 1 3" } },
+      { id: 67, q: "67. Consider the following statements :\nAssertion (A) : Delhi has not been accorded the status of a full state.\nReason (R) : Being capital of India, it occupies a special status.\nCodes :", options: { A: "Both (A) and (R) are correct and (R) is the correct explanation of (A)", B: "Both (A) and (R) are correct and (R) is not the correct explanation of (A)", C: "(A) is correct and (R) is not correct", D: "(R) is correct and (A) is not correct" } },
+      { id: 68, q: "68. The aim of Rajiv Awas Yojana is to make India", options: { A: "canal free", B: "slum free", C: "mosquito free", D: "None of the above." } },
+      { id: 69, q: "69. 5% income of X is equal to 15% income of Y and 10% income of Y is equal to 20% income of Z. If income of Z is Rs.3,000/-, then the total income of X, Y and Z in Rupees is ___", options: { A: "Rs.28,000", B: "Rs.12,000", C: "Rs.27,000", D: "Rs.16,000." } },
+      { id: 70, q: "70. Who is the author of the book “The Phantoms in the Brain” ?", options: { A: "Ruskin Bond", B: "Vikram Seth", C: "V.S. Subramanian Ramachandran", D: "Anita Desai" } },
+      { id: 71, q: "71. The chronological order of the following Chief Justices of India is ;\n1) Yogesh Kumar Sabarwal\n2) Sarosh Homi Kapadiya\n3) K.G.Balakrishnan\n4) Altamas Kabir\nCodes :", options: { A: "1, 2, 3, 4", B: "1, 3, 2, 4", C: "1, 2, 4, 3", D: "2, 4, 3, 1" } },
+      { id: 72, q: "72. Find the correct order of the Chairpersons of 14th, 15th & 16th Finance Commissions of India.", options: { A: "Nand Kishor Singh, Dr.Aravind Panagaria, Y.V.Reddy", B: "Y.V.Reddy, Dr.Aravind Panagaria, Nand Kishor Singh", C: "Y.V.Reddy, Nand Kishor Singh, Dr.Aravind Panagaria", D: "Dr.Aravind Panagaria, Nand Kishor Singh, Y.V.Reddy" } },
+      { id: 73, q: "73. Which one of the following is the key recommendation of the Justice Verma Committee report on 3rd February 2013 ?", options: { A: "Gender sensitisation through education", B: "End to human trafficking", C: "Review security laws in conflict zones", D: "Recommendation of death penalty in the rarest-of-rare cases." } },
+      { id: 74, q: "74. Match List I with List II related to type of respiration in insects :\nList I\na) Holopneustic\nb) Metapneustic\nc) Propneustic\nd) Branchipneustic\ne) Amphineustic\nList II\n1) Spiracles are replaced by gills\n2) Only the prothoracic gills are open\n3) All the spiracles are open\n4) Prothorcic and posterior abdominal spiracles are open\n5) Only last pair of spiracles are open\nCodes:\na b c d e", options: { A: "2 1 4 3 5", B: "3 5 2 1 4", C: "5 1 2 4 3", D: "4 2 5 3 1" } },
+      { id: 75, q: "75. The best source of Vitamin D is", options: { A: "Margarine", B: "Rice", C: "Wheat", D: "Sugarcane" } },
+      { id: 76, q: "76. Which among the following pairs is correctly matched ?", options: { A: "Ranjith Singh – Battle of Plassey", B: "Tipu Sultan – Treaty of Amritsar", C: "Hector Mundro – Battle of Buxar", D: "Watson – Treaty of Sriranga Patnam" } },
+      { id: 77, q: "77. Match List I with List II :\nList I\na) Atmiya Sabha\nb) Prarthana Sabha\nc) Arya Samaj\nd) Deccan Educational Society\nList II\n1) M.G.Ranade\n2) Raja Ram Mohan Rai\n3) Dayanand Saraswathi\n4) Atmaram Pandurang\nCodes:\na b c d", options: { A: "2 4 3 1", B: "1 3 2 4", C: "4 3 2 1", D: "3 2 1 4" } },
+      { id: 78, q: "78. Which committee recommended 27% reservation of Backward Communities ?", options: { A: "Sarkaria Commission", B: "Mandal Commission", C: "Kalelkar Commission", D: "Shah Commission" } },
+      { id: 79, q: "79. Which Schedule of the Indian Constitution specifies the powers, authority and responsibility of Panchayats ?", options: { A: "Seventh Schedule", B: "Ninth Schedule", C: "Eleventh Schedule", D: "Twelfth Schedule" } },
+      { id: 80, q: "80. Till which Five Year Plan, empowerment strategy had been growth linked ?", options: { A: "Fifth Five Year Plan", B: "Sixth Five Year Plan", C: "Seventh Five Year Plan", D: "Eighth Five Year Plan" } },
+      { id: 81, q: "81. Which state in India has the highest population density?", options: { A: "Uttar Pradesh", B: "Bihar", C: "Maharashtra", D: "West Bengal" } },
+      { id: 82, q: "82. Based on which of the following incidents was the Justice Verma Committee appointed in 2012 ?", options: { A: "Collapse of northern power grid in 22 States.", B: "Brutal gang rape of 23 year old Delhi student", C: "Execution of Ajmal Kasab linked with Mumbai attack", D: "Death of over 100 persons in Assam due to overcrowded ferry capsized in the Brahmaputra river." } },
+      { id: 83, q: "83. Which Indian state is known as the \"Land of Five Rivers\"?", options: { A: "Punjab", B: "Haryana", C: "Gujarat", D: "Rajasthan" } },
+      { id: 84, q: "84. Which language has the highest number of speakers in India?", options: { A: "Hindi", B: "Bengali", C: "Telugu", D: "Marathi" } },
+      { id: 85, q: "85. Which region of India is known for its tribal population?", options: { A: "Northern Plains", B: "Western Desert", C: "Central India", D: "Northeast India" } },
+      { id: 86, q: "86. What is the primary occupation of the majority of Indians?", options: { A: "Industry", B: "Agriculture", C: "Services", D: "Mining" } },
+      { id: 87, q: "87. Which Indian city is known as the \"Silicon Valley of India\"?", options: { A: "Hyderabad", B: "Pune", C: "Bengaluru", D: "Chennai" } },
+      { id: 88, q: "88. Consider the following statements:\nI. Prime Minister appoints the Finance Commission of India every five years.\nII. 16th Finance Commission was appointed on 31st December 2023.\nIII. Dr. Aravind Panagaria is the chairperson of the 16th Finance Commission.\nIV. It has submitted its recommendations for the year 2026-2027 to 2030-2031.\nWhich of the above statements are correct ?", options: { A: "I, II and III are correct", B: "I, III and IV are correct", C: "II, III, IV are correct", D: "All are correct." } },
+      { id: 89, q: "89. Which state is the largest in India by area?", options: { A: "Maharashtra", B: "Madhya Pradesh", C: "Rajasthan", D: "Uttar Pradesh" } },
+      { id: 90, q: "90. Consider the following statements:\nI. India followed the erstwhile Soviet Union for designing Five Year Plans in India from 1951.\nII. A Planning Commission was constituted under the Chairmanship of the Prime Minister of India for recommending over future plans.\nIII. Planning Commission was replaced by NITI Ayog in the year 2015 and five year plans were not announced after 2017.\nIV. There were 12 Five Year Plans from 1951 to 2017.\nWhich of the above statements are correct ?", options: { A: "I, II, III are correct", B: "I, III, IV are correct", C: "II, III, IV are correct", D: "All are correct" } },
+      { id: 91, q: "91. The Paris Agreement on Climate Change is an international legally binding treaty adopted in the year 2015 at the United Nations Conference on Climate Change (COP21) held in Paris, France. The treaty came into force in the year ___", options: { A: "2015", B: "2016", C: "2019", D: "2021" } },
+      { id: 92, q: "92. Which among the following pairs not correct ?\nI. CER – Certified Emission Reductions\nII. ERU – Emission Reduction Units\nIII. ITMO – Internationally Transferred Mitigation Outcome", options: { A: "I and II are correct", B: "II and III are correct", C: "I and III are correct", D: "All are correct." } },
+      { id: 93, q: "93. Consider the following statements regarding Nobel Prize Winners for the 2024.\nI. Nihon Hidankyo, a Japanese orgainsation working for the survivors of Hiroshima and Nagasaki atom bomb attack, won 2024 Nobel Peace Prize.\nII. Han Kang, a South Korean Writer won 2024 Nobel Literature Prize.\nIII. Daron Acemoglu, Simon Johnson and James A. Robinson won 2024 Nobel Economics Prize.\nIV. John J.Hopfield and Geoffrey E.Hinton won 2024 Nobel Prize for Chemistry.\nWhich of the above statements are correct ?", options: { A: "I, II, III are correct", B: "I, II, IV are correct", C: "II, III, IV are correct", D: "I, III, IV are correct" } },
+      { id: 94, q: "94. Which of the following statements relating to 26th United Nations Climate Change Conference held in Glasgow, Scotland, United Kingdom in 2021 is/are correct ?\nI. Brazil, home to 60% of the Amazon rainforest, promised to halt and reverse deforestation by 2030.\nII. Leaders of more than 100 countries with around 85% of the world's forests, including Canada, Russia, agreed to end deforestation by 2030.\nIII. Article 6 of the Paris Agreement describes rules for an international carbon market (such as for trees in the deforestation agreement).\nIV. Australia, China, Russia, India and Iran signed the deal for reduction of emission of methane by 30% before 2030.\nV. India, the third-largest emitter of carbon dioxide, set the latest target date planning to be net-zero by 2070 whereas China, the largest emitter of carbon dioxide set it for 2060.", options: { A: "I, II, III, V are correct", B: "II, III, IV, V are correct", C: "I, III, IV, V are correct", D: "All are correct" } },
+      { id: 95, q: "95. On January 1, 2025, the Union Ministry of Defence declared the year 2025 as", options: { A: "Year of Peace", B: "Year of Reforms", C: "Year of Wars", D: "Year of Rejoice" } },
+      { id: 96, q: "96. Consider the following statements about the Prime Minister Dhan Dhaanya Krishi Yojana is/are correct ?\nI. It is a new initiative aimed at supporting farmers in 100 regions facing challenges in agriculture.\nII. These areas have low crop yields, and farmers often struggle to access financial assistance.\nIII. The scheme, in collaboration with the state government, aims to cover 100 districts in the country, and around 1.7 crore farmers will benefit from it.\nIV. The scheme aims to generate opportunities in rural areas to encourage migration of farmers.", options: { A: "I, II, III are correct", B: "II, III, IV are correct", C: "I, III, IV are correct", D: "All are correct" } },
+      { id: 97, q: "97. The National Manufacturing Mission is the central government mission focussing on __", options: { A: "Increased manufacture of food grains", B: "Intensive agriculture cropping", C: "furthering of Make In India project for Small, Medium and Large Industries engaged in toys production.", D: "Increase in the manufacture of electronic goods." } },
+      { id: 98, q: "98. 2025 Australian Open Tennis Tournament Men’s Singles title winner", options: { A: "Alexander Zverev", B: "Novak Jokovic", C: "Jannik Sinner", D: "Rafael Nadal" } },
+      { id: 99, q: "99. Who is the winner of 2024 Nobel Peace Prize ?", options: { A: "Geoffery Hinton", B: "Michael Talagrand", C: "James A Robinson", D: "Nihon Hidankyo" } },
+      { id: 100, q: "100. Who is the winner of 2024 M.S.Swaminathan Award ?", options: { A: "Dr.Podupalli Maruthi Prasanna", B: "John J. Hopefield", C: "Andrew G.Barto", D: "Cary Fowler" } }
+    ];
+
+    const containerEl = document.getElementById("questionsContainer");
+
+    questions.forEach((item) => {
+      const card = document.createElement("section");
+      card.className = "question-card";
+
+      const qText = document.createElement("p");
+      qText.className = "q-text";
+      qText.textContent = item.q;
+      card.appendChild(qText);
+
+      const optionsList = document.createElement("div");
+      optionsList.className = "options-list";
+
+      ["A", "B", "C", "D"].forEach((key) => {
+        const label = document.createElement("label");
+        label.className = "option-item";
+
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+
+        const span = document.createElement("span");
+        span.className = "option-label";
+        span.textContent = `(${key}) ${item.options[key]}`;
+
+        label.appendChild(checkbox);
+        label.appendChild(span);
+        optionsList.appendChild(label);
+      });
+
+      card.appendChild(optionsList);
+      containerEl.appendChild(card);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      const key = e.key.toLowerCase();
+      if ((e.ctrlKey || e.metaKey) && ["c", "x", "p", "s", "u", "a"].includes(key)) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
